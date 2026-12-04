@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio profissional de Gustavo — experiência comercial, atendimento consultivo e Engenharia de Software em formação.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Gustavo | Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1220;--panel:#111c2e;--panel2:#142238;--text:#edf4ff;--muted:#a8b6ca;--line:rgba(174,196,225,.16);--accent:#54d6c7;--accent2:#86a9ff;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(66,113,180,.18),transparent 36%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font:800 19px Manrope,sans-serif;letter-spacing:-.7px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:25px;color:var(--muted);font-size:13px}.navlinks a:hover,.textlink:hover{color:var(--accent)}
+    .hero{padding:100px 0 88px;display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:center}
+    .eyebrow{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+    h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.15;letter-spacing:-1.2px}
+    h1{font-size:clamp(42px,6vw,70px);margin:18px 0 20px;max-width:760px}h1 em{font-style:normal;color:var(--accent)}
+    .lead{font-size:18px;color:var(--muted);max-width:680px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 18px;border-radius:9px;font-weight:700;font-size:13px;border:1px solid var(--line);display:inline-flex;align-items:center;gap:9px}.btn.primary{background:var(--accent);color:#07151a;border-color:var(--accent)}.btn:hover{transform:translateY(-2px);transition:.2s}
+    .profile-card{background:linear-gradient(145deg,rgba(84,214,199,.12),rgba(134,169,255,.08));border:1px solid var(--line);border-radius:20px;padding:27px;box-shadow:0 22px 70px rgba(0,0,0,.22)}
+    .monogram{width:76px;height:76px;border-radius:18px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#07151a;font:800 28px Manrope;margin-bottom:24px}
+    .profile-card h3{font-size:20px;margin:0 0 5px}.profile-card p{color:var(--muted);font-size:13px;margin:0}
+    .quick{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:24px}.quick div{border-top:1px solid var(--line);padding-top:12px}.quick strong{display:block;font:700 19px Manrope}.quick small{color:var(--muted);font-size:11px}
+    section{padding:70px 0;border-top:1px solid var(--line)}.section-head{max-width:680px;margin-bottom:32px}.section-head h2{font-size:clamp(29px,4vw,40px);margin:9px 0 12px}.section-head p{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:25px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:25px}.panel p{color:var(--muted);margin:0}.panel p+p{margin-top:13px}
+    .pillrow{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.pill{font-size:12px;color:#d5e3f7;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:7px 11px}
+    .timeline{display:grid;gap:14px}.role{display:grid;grid-template-columns:180px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}.role:last-child{border:0}.date{font-size:12px;color:var(--accent);font-weight:700}.role h3{font-size:18px;margin:0 0 5px;letter-spacing:-.4px}.role .org{color:var(--muted);font-size:13px;margin-bottom:10px}.role p{color:var(--muted);margin:0;font-size:14px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.project{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:23px;min-height:210px}.project .num{font:700 12px Manrope;color:var(--accent)}.project h3{font-size:18px;letter-spacing:-.4px;margin:15px 0 9px}.project p{color:var(--muted);font-size:13px;margin:0}.project .tag{display:inline-block;margin-top:17px;color:var(--accent2);font-size:11px;font-weight:700}
+    .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:19px}.skill h3{font-size:15px;letter-spacing:0;margin:0 0 7px}.skill p{font-size:13px;color:var(--muted);margin:0}
+    .callout{background:linear-gradient(120deg,rgba(84,214,199,.12),rgba(134,169,255,.1));border:1px solid var(--line);border-radius:18px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:24px}.callout h2{font-size:29px;margin:0 0 8px}.callout p{color:var(--muted);margin:0}
+    footer{padding:30px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:15px}
+    @media(max-width:780px){.hero{grid-template-columns:1fr;padding:70px 0}.profile-card{max-width:460px}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.role{grid-template-columns:1fr;gap:5px}.navlinks{gap:12px;font-size:11px}.callout{display:block}.callout .btn{margin-top:20px}}
+    @media(max-width:480px){.wrap{width:min(var(--max),calc(100% - 30px))}nav{height:auto;padding:17px 0;align-items:flex-start;gap:14px;flex-direction:column}.navlinks{flex-wrap:wrap}.hero{padding:55px 0}.lead{font-size:16px}.skills{grid-template-columns:1fr}section{padding:55px 0}footer{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav aria-label="Navegação principal">
+      <a class="brand" href="#inicio">GUSTAVO<span>.</span></a>
+      <div class="navlinks">
+        <a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#projetos">Projetos</a><a href="#formacao">Formação</a><a href="#contato">Contato</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="wrap hero" id="inicio">
+      <div>
+        <div class="eyebrow">Portfólio profissional</div>
+        <h1>Experiência de mercado.<br><em>Visão de tecnologia.</em></h1>
+        <p class="lead">Sou Gustavo, profissional com experiência no comércio e em vendas, atualmente em formação em Engenharia de Software. Quero unir visão de negócio, relacionamento com pessoas e tecnologia para resolver problemas reais.</p>
+        <div class="actions">
+          <a class="btn primary" href="#experiencia">Conheça minha trajetória <span>↗</span></a>
+          <a class="btn" href="https://github.com/gustavoprojhects" target="_blank" rel="noopener">Meu GitHub ↗</a>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="monogram">G</div>
+        <h3>Gustavo</h3>
+        <p>Comércio • Vendas • Engenharia de Software</p>
+        <div class="quick">
+          <div><strong>2023</strong><small>Início da trajetória na Leroy Merlin</small></div>
+          <div><strong>2028</strong><small>Previsão de conclusão da graduação</small></div>
+        </div>
+      </aside>
+    </div>
+
+    <section id="sobre"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">01 / Sobre mim</div><h2>Conecto pessoas, negócios e tecnologia.</h2><p>Uma trajetória construída no contato direto com clientes e desafios do dia a dia, agora ampliada pelo estudo de tecnologia.</p></div>
+      <div class="about-grid">
+        <div class="panel">
+          <p>Minha experiência profissional foi desenvolvida principalmente no ambiente comercial, com atuação em vendas, atendimento consultivo, negociação e acompanhamento das necessidades dos clientes.</p>
+          <p>Na Leroy Merlin, tive contato com diferentes etapas da jornada de compra, produtos, soluções para ambientes e demandas que exigem comunicação clara, organização e foco na resolução de problemas.</p>
+          <p>Atualmente curso Engenharia de Software e busco oportunidades para desenvolver minha carreira em tecnologia, aproveitando também a visão prática de negócio que construí no comércio.</p>
+        </div>
+        <div class="panel">
+          <h3 style="margin-top:0">Meu diferencial</h3>
+          <p>Entendo a importância de ouvir o usuário, compreender uma necessidade e transformar essa necessidade em uma solução viável. Quero levar essa mentalidade para equipes e projetos de tecnologia.</p>
+          <div class="pillrow"><span class="pill">Atendimento consultivo</span><span class="pill">Negociação</span><span class="pill">Comunicação</span><span class="pill">Resolução de problemas</span><span class="pill">Visão de negócio</span><span class="pill">Aprendizado contínuo</span></div>
+        </div>
+      </div>
+    </div></section>
+
+    <section id="experiencia"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">02 / Experiência</div><h2>Vivência prática no mercado.</h2><p>Experiências que desenvolveram minha comunicação, organização e capacidade de lidar com desafios reais.</p></div>
+      <div class="panel timeline">
+        <article class="role"><div class="date">Desde 2023</div><div><h3>Assessor de Vendas</h3><div class="org">Leroy Merlin</div><p>Atuação em vendas e atendimento consultivo no varejo de construção, reforma e decoração. Experiência com identificação de necessidades, apresentação de soluções, negociação, acompanhamento de clientes, metas comerciais e relacionamento com diferentes áreas. Participação em treinamentos e apoio à organização das rotinas do setor.</p></div></article>
+        <article class="role"><div class="date">Experiência anterior</div><div><h3>Operações de loja / Estoque</h3><div class="org">Riachuelo</div><p>Vivência em rotinas de estoque e logística de loja, com contato com organização de produtos, processos operacionais e suporte ao funcionamento do varejo.</p></div></article>
+      </div>
+    </div></section>
+
+    <section id="projetos"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">03 / Projetos e iniciativas</div><h2>Experiências que podem virar soluções.</h2><p>Seleção inicial de frentes de atuação. Projetos técnicos acadêmicos e repositórios de código serão adicionados conforme forem disponibilizados.</p></div>
+      <div class="cards">
+        <article class="project"><div class="num">CASE 01</div><h3>Atendimento consultivo e vendas</h3><p>Experiência em compreender necessidades de clientes, apresentar alternativas e acompanhar a jornada de compra no varejo.</p><span class="tag">COMERCIAL · CLIENTE</span></article>
+        <article class="project"><div class="num">CASE 02</div><h3>Organização e rotina de setor</h3><p>Vivência com organização de produtos, apoio a processos de loja, metas e colaboração com diferentes equipes.</p><span class="tag">PROCESSOS · OPERAÇÃO</span></article>
+        <article class="project"><div class="num">EM DESENVOLVIMENTO</div><h3>Projetos de Engenharia de Software</h3><p>Espaço reservado para projetos acadêmicos e pessoais, com descrição do problema, tecnologias utilizadas, solução e link para o código.</p><span class="tag">TECNOLOGIA · APRENDIZADO</span></article>
+      </div>
+    </div></section>
+
+    <section id="formacao"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">04 / Formação e competências</div><h2>Construindo minha base em tecnologia.</h2></div>
+      <div class="about-grid">
+        <div class="panel"><h3 style="margin-top:0">Engenharia de Software</h3><p>Graduação em andamento</p><div class="pillrow"><span class="pill">Previsão: novembro de 2028</span><span class="pill">Aprendizado contínuo</span></div><p style="margin-top:18px">A formação fortalece minha base para compreender, projetar e desenvolver soluções de software. Os conteúdos e tecnologias específicos serão detalhados à medida que eu confirmar e organizar meus projetos e conhecimentos.</p></div>
+        <div class="panel"><h3 style="margin-top:0">Competências profissionais</h3><div class="pillrow"><span class="pill">Vendas e negociação</span><span class="pill">Atendimento ao cliente</span><span class="pill">Comunicação</span><span class="pill">Trabalho em equipe</span><span class="pill">Organização</span><span class="pill">Resolução de problemas</span><span class="pill">Visão comercial</span><span class="pill">Engenharia de Software — em formação</span></div></div>
+      </div>
+    </div></section>
+
+    <section id="contato"><div class="wrap">
+      <div class="callout"><div><div class="eyebrow">05 / Contato</div><h2>Vamos conversar?</h2><p>Estou aberto a oportunidades, conexões profissionais e projetos que unam negócio e tecnologia.</p></div><a class="btn primary" href="https://github.com/gustavoprojhects" target="_blank" rel="noopener">Acessar meu GitHub ↗</a></div>
+    </div></section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> Gustavo. Portfólio profissional.</span><span>Desenvolvido com HTML, CSS e JavaScript.</span></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
